@@ -1,0 +1,31 @@
+# Environment variables & secrets
+.env
+*.env
+!.env.example
+!backend/.env.example
+
+# Python virtual environments & caches
+venv/
+venv311/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / Frontend build artifacts
+node_modules/
+frontend/dist/
+
+# Databases & runtime logs
+*.db
+*.sqlite
+*.sqlite3
+logs/
+*.log
+*.log.*
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
